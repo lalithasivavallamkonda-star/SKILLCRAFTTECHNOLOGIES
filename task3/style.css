@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 400px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+#question {
+  margin-bottom: 15px;
+}
+
+/* OPTIONS */
+.option {
+  display: block;
+  margin: 5px 0;
+  padding: 12px;
+  background: #222;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.option:hover {
+  background: cyan;
+  color: black;
+}
+
+/* SELECTED OPTION */
+.option.selected {
+  background: cyan;
+  color: black;
+}
+
+/* BUTTON */
+button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  background: cyan;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: white;
+}
+
+/* RESULT */
+#result {
+  font-size: 20px;
+}
+
+/* FILL INPUT (FIXED SIZE) */
+#fillInput {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  margin-top: 10px;
+  border: none;
+  outline: none;
+}
